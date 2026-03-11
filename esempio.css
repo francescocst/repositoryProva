@@ -1,0 +1,33 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Pinyon+Script&family=Tilt+Prism&display=swap');
+
+img {border-radius: 15px;
+       }
+
+p {color: blue;
+        }
+        #PRIMO {color: brown; }
+        .PRIMO {color: rgb(43, 46, 226);
+                 background-color: green;}
+       #UNO {text-align: center;
+              background-color: green;
+              text-decoration: underline;
+              padding: 30px;
+       }
+       img.NATURA {width: 30%;
+       }
+
+body { background-color: greenyellow;
+       text-align: center;
+       color: darkturquoise;
+       font-size: large;
+       font-family: "DynaPuff", system-ui;
+       }
+
+h1     {background-color: brown;
+        box-shadow: 25px black;
+        margin: 15px 15px 15px 15px;
+        border-style: groove;
+        border-color: chartreuse;
+        border-radius: 50px;
+       }
